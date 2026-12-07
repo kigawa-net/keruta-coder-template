@@ -32,7 +32,7 @@ jobs:
           echo "tag=$TAG" >> $GITHUB_OUTPUT
           
       - name: Create Release
-        uses: softprops/action-gh-release@v1
+        uses: https://github.com/softprops/action-gh-release@v1
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
           name: "Coder Workspace Template ${{ steps.tag.outputs.tag }}"
